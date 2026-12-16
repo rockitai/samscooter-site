@@ -16,7 +16,7 @@
   --ink:#1B1517; --muted:#5F5559; --line:#E5DEDF;
   --accent:#A3141F; --accent-hover:#860F18; --accent-soft:#F7E6E7; --on-accent:#FFFFFF;
   --night:#1A1214; --night-ink:#F6F0F0; --night-muted:#C9BBBE;
-  --wa:#178A45; --star:#C98A0B;
+  --wa:#117A3B; --star:#C98A0B;
   --f-display:"Rubik","Assistant",system-ui,"Segoe UI",Arial,sans-serif;
   --f-body:"Assistant",system-ui,"Segoe UI",Arial,sans-serif;
   --r-lg:28px; --r-md:16px; --r-sm:10px;
@@ -29,14 +29,14 @@
   --ink:#F4EEEF; --muted:#B6AAAE; --line:#352C2F;
   --accent:#E24955; --accent-hover:#EC6A74; --accent-soft:#3B1D21; --on-accent:#FFFFFF;
   --night:#0C0809; --night-ink:#F6F0F0; --night-muted:#C3B4B7;
-  --wa:#2BB462; --star:#F0B43A; color-scheme:dark;
+  --wa:#117A3B; --star:#F0B43A; color-scheme:dark;
 }}
 :root[data-theme="dark"]{
   --bg:#141012; --surface:#1D181A; --sunk:#251F21;
   --ink:#F4EEEF; --muted:#B6AAAE; --line:#352C2F;
   --accent:#E24955; --accent-hover:#EC6A74; --accent-soft:#3B1D21; --on-accent:#FFFFFF;
   --night:#0C0809; --night-ink:#F6F0F0; --night-muted:#C3B4B7;
-  --wa:#2BB462; --star:#F0B43A; color-scheme:dark;
+  --wa:#117A3B; --star:#F0B43A; color-scheme:dark;
 }
 
 *,*::before,*::after{box-sizing:border-box}
@@ -236,7 +236,7 @@ ul.clean{list-style:none; margin:0; padding:0}
 .cta{background:var(--night); color:var(--night-ink); position:relative; overflow:hidden}
 .cta .wheel-bg{position:absolute; width:520px; aspect-ratio:1; inset-inline-start:-140px; top:50%; transform:translateY(-50%); color:var(--accent); opacity:.18; pointer-events:none}
 .cta-inner{position:relative; display:grid; gap:22px; max-width:760px}
-.cta .eyebrow{color:var(--accent)}
+.cta .eyebrow{color:#F2707A}
 .cta h2{font-size:clamp(2.2rem,5vw,3.6rem); font-weight:800}
 .cta p{color:var(--night-muted); font-size:1.2rem}
 .cta-badges{display:flex; flex-wrap:wrap; gap:10px 26px; color:var(--night-muted); font-weight:600}
@@ -696,7 +696,7 @@ ul.clean{list-style:none; margin:0; padding:0}
     </div>
     <div class="legal">
       <span>© 2026 סאמסקוטר בע״מ. כל הזכויות שמורות.</span>
-      <nav aria-label="מידע משפטי"><a href="#">מדיניות פרטיות</a><a href="#">תנאי שימוש</a><a href="#">נגישות</a></nav>
+      <nav aria-label="מידע משפטי"><a href="#">מדיניות פרטיות</a><a href="#">תנאי שימוש</a><a href="/accessibility">הצהרת נגישות</a></nav>
     </div>
   </div>
 </footer>
@@ -753,5 +753,6 @@ ul.clean{list-style:none; margin:0; padding:0}
   wire('contact-form',function(f){var e=v(f,'email'), m=v(f,'message'); return 'שלום סאמסקוטר,\nשם: '+v(f,'name')+'\nטלפון: '+v(f,'phone')+(e?'\nדוא״ל: '+e:'')+(m?'\n\n'+m:'')});
 })();
 </script>
+<script src="/js/a11y-widget.js" defer data-statement="/accessibility" data-side="right" data-bottom-mobile="84"></script>
 </body>
 </html>
